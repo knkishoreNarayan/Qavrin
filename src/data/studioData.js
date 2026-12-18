@@ -121,6 +121,33 @@ export const STUDIO_METRICS = [
   { label: 'Static frontend build', value: 100, suffix: '%' },
 ];
 
+export const STUDIO_AVATARS = [
+  {
+    id: 'brand-director',
+    role: 'Brand Identity',
+    src: '/media/avatar-01-400.jpg',
+    alt: 'Hand-drawn charcoal and orange crayon avatar representing QAVRIN Brand Identity',
+  },
+  {
+    id: 'creative-tech',
+    role: 'Web Engineering',
+    src: '/media/avatar-02-400.jpg',
+    alt: 'Hand-drawn charcoal and orange crayon avatar representing QAVRIN Web Engineering',
+  },
+  {
+    id: 'uiux-designer',
+    role: 'Mobile UI/UX',
+    src: '/media/avatar-03-400.jpg',
+    alt: 'Hand-drawn charcoal and orange crayon avatar representing QAVRIN Mobile UI/UX',
+  },
+  {
+    id: 'motion-lead',
+    role: 'Digital Motion',
+    src: '/media/avatar-04-400.jpg',
+    alt: 'Hand-drawn charcoal and orange crayon avatar representing QAVRIN Digital Motion',
+  },
+];
+
 export const STUDIO_FAQS = [
   {
     question: 'Services the studio builds for teams',

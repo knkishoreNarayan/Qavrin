@@ -3,6 +3,7 @@ import { ArrowUpRight, Menu, Pause, Play, X } from 'lucide-react';
 import {
   DISCIPLINES,
   PROCESS_STEPS,
+  STUDIO_AVATARS,
   STUDIO_FAQS,
   STUDIO_METRICS,
   STUDIO_NAV,
@@ -313,6 +314,8 @@ export function App() {
               <div className="hero__media span-6 start-7">
                 <img
                   src="/media/studio-desk-1200.jpg"
+                  srcSet="/media/studio-desk-640.jpg 640w, /media/studio-desk-1200.jpg 1200w"
+                  sizes="(max-width: 639px) 342px, 628px"
                   width={1200}
                   height={800}
                   alt="Warm daylight MacBook studio workstation arranged for QAVRIN product design"
@@ -453,8 +456,8 @@ export function App() {
                 <div className="motion-studio__backdrop">
                   <img
                     src="/media/system-story-poster.jpg"
-                    width={640}
-                    height={1138}
+                    width={400}
+                    height={711}
                     alt="QAVRIN motion identity composition frame"
                     loading="lazy"
                   />
@@ -575,16 +578,18 @@ export function App() {
                   Send a project brief
                 </a>
               </p>
-              <div className="faq-photo">
-                <img
-                  src="/media/work-web-1200.jpg"
-                  srcSet="/media/work-web-640.jpg 640w, /media/work-web-1200.jpg 1200w"
-                  sizes="(max-width: 1023px) 100vw, 519px"
-                  width={1200}
-                  height={1500}
-                  alt="Laptop workstation beside architectural window overlooking skyline"
-                  loading="lazy"
-                />
+              <div className="faq-avatar-grid">
+                {STUDIO_AVATARS.map((avatar) => (
+                  <div key={avatar.id} className="faq-avatar-tile">
+                    <img
+                      src={avatar.src}
+                      width={300}
+                      height={300}
+                      alt={avatar.alt}
+                      loading="lazy"
+                    />
+                  </div>
+                ))}
               </div>
             </div>
 
